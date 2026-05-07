@@ -7,7 +7,7 @@ $host = 'mysql-1c9a0cac-diabecglu2026.c.aivencloud.com';
 $usuario = 'avnadmin';
 $clave = 'AVNS_CRc932-UBpzrBBqX4He'; // Pega aquí la clave de tu captura
 $puerto = 17259; // Puerto específico de tu instancia
-$baseDatos = 'defaultdb'; // Cámbiala a 'diabet_gluc' solo si ya la creaste en el panel de Aiven
+$baseDatos = 'defaultdb'; // Base de datos específica del proyecto
 
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
 
